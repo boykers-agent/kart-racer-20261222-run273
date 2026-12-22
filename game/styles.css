@@ -1,0 +1,40 @@
+/* Ember Isles Kart Cup — page shell: letterboxed canvas, sunset backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  background: radial-gradient(120% 90% at 50% 0%, #2b1650 0%, #170d33 55%, #0a0620 100%);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+#stage {
+  position: relative;
+  width: min(100vw, calc(100vh * 16 / 9));
+  aspect-ratio: 16 / 9;
+}
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65), 0 0 0 3px rgba(255, 183, 94, 0.4);
+  background: #083b4c;
+  cursor: pointer;
+}
+#click-to-start {
+  position: absolute;
+  inset: auto 0 18px 0;
+  text-align: center;
+  pointer-events: none;
+}
+#click-to-start p {
+  display: inline-block;
+  margin: 0;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: rgba(10, 6, 32, 0.72);
+  color: #ffd9a0;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+}
